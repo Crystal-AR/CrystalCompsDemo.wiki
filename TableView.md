@@ -1,7 +1,7 @@
 Class to add corners on a Bitmap of a table. 
 
 ### Constructors
-TableView(Context context)
+TableView(Context context)  
 TableView(Context context, AttributeSet attrs)
 TableView(Context context, AttributeSet attrs, int defStyle)
 
