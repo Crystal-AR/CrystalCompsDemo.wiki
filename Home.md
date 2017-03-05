@@ -10,3 +10,8 @@ CrystalCompsDemo aims to showcase the applications of CrystalAR:
 5. Replace certain words in text 
 6. Find the corners of a table 
 7. Select and place an object on a table
+
+
+## Run CrystalCompsDemo
+
+The app was developed for an Android platform and can be built and run on Android Studio.
