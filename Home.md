@@ -9,4 +9,4 @@ CrystalCompsDemo aims to showcase the applications of CrystalAR:
 4. Recognize and tap on emails in an image and open compose email on a Mail application
 5. Replace certain words in text 
 6. Find the corners of a table 
-7. Place an object on a table
+7. Select and place an object on a table
