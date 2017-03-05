@@ -14,4 +14,4 @@ CrystalCompsDemo aims to showcase the applications of CrystalAR:
 
 ## Run CrystalCompsDemo
 
-The app was developed for an Android platform and can be built and run on Android Studio.
+The app was developed for an Android platform and can be built and run on Android Studio. When running it on the emulator, assign a high RAM.
