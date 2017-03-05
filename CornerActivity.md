@@ -7,7 +7,7 @@ Class for activity that finds corners on an image
 | onActivityResult(int requestCode, int resultCode, Intent data) | void | Get photo from either camera or library. Call initiateCornerHandler passing the imageview to have the corners drawn on it |
 | initiateCornerHandler(ImageView imageView) | void | Start thread to detect corners. This thread is created from the findCornersRunnable passed back from CrystalAR which takes in our cornerHandler and photo |
 
-Sub Class: cornerHandler
+# Sub Class: cornerHandler
 
 This class extends Handler and handles messages returned from our corner detection thread, updating the UI accordingly. Takes an ImageView to hold our mutableBitmap.
 
