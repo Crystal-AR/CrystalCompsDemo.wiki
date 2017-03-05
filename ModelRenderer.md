@@ -9,4 +9,4 @@ ModelRenderer(Context context)
 | initScene() | void | Creates a directional light. |
 | renderModel(Integer modelID, Integer texture, String type) | void |  Clear lights, creates material and adds texture to model. Parses .obj files and sets material of model. Adds model to scene. |
 | setPosition(Double x, Double y, Double z) | void | Sets model's position relative to virtual world's coordinates. |
-| onRender(final long elapsedTime, final double deltaTime) |void | rotates object |
+| onRender(final long elapsedTime, final double deltaTime) |void | Rotates object |
