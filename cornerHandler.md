@@ -6,4 +6,4 @@ cornerHandler(ImageView imageView)
 ### Methods
 | Method Signature | Type | Description |
 | :-------------: |:-------------:| :-------------:|
-| handleMessage(Message message) | void |  |
+| handleMessage(Message message) | void | handles message returned from corner detection thread, makes the bitmap mutable, draws bitmap on canvas and draws blue dots on each corner found. The corners are returned in the message.obj |
