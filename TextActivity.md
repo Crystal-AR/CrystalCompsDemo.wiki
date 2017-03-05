@@ -1,8 +1,5 @@
 Class for setting up the Text features in the Demo App. 
 
-### Constructors
-CornerFinder()
-
 ### Methods
 | Method Signature | Type | Description |
 | :-------------: |:-------------:| :-------------:|
